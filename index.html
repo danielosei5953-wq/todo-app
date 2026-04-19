@@ -1,25 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>To-Do List App</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-  <div class="container">
-    <h1>To-Do List</h1>
-    <p class="subtitle">Organize your tasks and stay productive</p>
+  <body>
+    <div class="calculator">
+      <h2>Calculator</h2>
 
-    <div class="todo-input">
-      <input type="text" id="taskInput" placeholder="Enter a new task...">
-      <button id="addTaskBtn">Add</button>
+      <input type="text" id="display" disabled />
+
+      <div class="buttons">
+        <button class="btn clear">C</button>
+        <button class="btn delete">DEL</button>
+        <button class="btn operator">/</button>
+        <button class="btn operator">*</button>
+
+        <button class="btn">7</button>
+        <button class="btn">8</button>
+        <button class="btn">9</button>
+        <button class="btn operator">-</button>
+
+        <button class="btn">4</button>
+        <button class="btn">5</button>
+        <button class="btn">6</button>
+        <button class="btn operator">+</button>
+
+        <button class="btn">1</button>
+        <button class="btn">2</button>
+        <button class="btn">3</button>
+        <button class="btn equal">=</button>
+
+        <button class="btn zero">0</button>
+        <button class="btn">.</button>
+      </div>
     </div>
-
-    <ul id="taskList"></ul>
-  </div>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
+
+
